@@ -1,0 +1,56 @@
+[
+  {
+    "history_id": "HIS-9889260C1AF9",
+    "claim_id": "CLM-2026-0001",
+    "updated_by_user_id": "USR-BBCF71E5",
+    "status_from": "DRAFT",
+    "status_to": "SUBMITTED",
+    "remarks": "Claim submitted.",
+    "changed_at": "2026-10-23T12:04:00.597336+00:00"
+  },
+  {
+    "history_id": "HIS-AD0EC5649656",
+    "claim_id": "CLM-2026-0001",
+    "updated_by_user_id": "USR-C665A5CF",
+    "status_from": "SUBMITTED",
+    "status_to": "NEEDS_INFORMATION",
+    "remarks": "Hi Mytri .\nYour amount is mismatching please update your claim accoriding to your documents .\n\nThank you dental doctor .",
+    "changed_at": "2026-10-23T12:09:41.413244+00:00"
+  },
+  {
+    "history_id": "HIS-B52D25B6B6EC",
+    "claim_id": "CLM-2026-0001",
+    "updated_by_user_id": "USR-BBCF71E5",
+    "status_from": "NEEDS_INFORMATION",
+    "status_to": "UNDER_REVIEW",
+    "remarks": "Hi Lokesh .\nI shofted from dental to ventary doctor . please update you Knowledge .",
+    "changed_at": "2026-10-23T12:12:25.888896+00:00"
+  },
+  {
+    "history_id": "HIS-7A3E9C40E6B1",
+    "claim_id": "CLM-2026-0001",
+    "updated_by_user_id": "USR-C665A5CF",
+    "status_from": "UNDER_REVIEW",
+    "status_to": "NEEDS_INFORMATION",
+    "remarks": "money",
+    "changed_at": "2026-10-23T12:14:23.232594+00:00"
+  },
+  {
+    "history_id": "HIS-E66EDE338CE4",
+    "claim_id": "CLM-2026-0001",
+    "updated_by_user_id": "USR-BBCF71E5",
+    "status_from": "NEEDS_INFORMATION",
+    "status_to": "UNDER_REVIEW",
+    "remarks": "hi jsba",
+    "changed_at": "2026-10-23T12:14:59.880336+00:00"
+  },
+  {
+    "history_id": "HIS-9ACA80710B8A",
+    "claim_id": "CLM-2026-0001",
+    "updated_by_user_id": "USR-C665A5CF",
+    "status_from": "UNDER_REVIEW",
+    "status_to": "APPROVED",
+    "remarks": "Reviewed by claims officer",
+    "changed_at": "2026-10-23T12:16:15.904030+00:00"
+  }
+]
