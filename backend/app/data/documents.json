@@ -1,0 +1,38 @@
+[
+  {
+    "document_id": "DOC-3115A4EEAB6E",
+    "claim_id": "CLM-2026-0001",
+    "uploaded_by_user_id": "USR-CLAIMANT-001",
+    "document_type": "HOSPITAL_BILL",
+    "original_file_name": "Persephone_Analysis_Report.pdf",
+    "stored_file_name": "dc750ae601fe438694a0a472b9f413b4.pdf",
+    "file_path": "C:\\Users\\chandrahas.deshabati\\Downloads\\claimflow_module2_backend\\backend\\app\\uploads\\CLM-2026-0001\\dc750ae601fe438694a0a472b9f413b4.pdf",
+    "mime_type": "application/pdf",
+    "file_size": 101752,
+    "uploaded_at": "2026-09-21T09:54:34.258637+00:00"
+  },
+  {
+    "document_id": "DOC-DED1A61055F6",
+    "claim_id": "CLM-2026-0001",
+    "uploaded_by_user_id": "USR-CLAIMANT-001",
+    "document_type": "DISCHARGE_SUMMARY",
+    "original_file_name": "Metro_Pass_Application..pdf",
+    "stored_file_name": "a75cba26fae7454594eeaf1bfd5a2c5f.pdf",
+    "file_path": "C:\\Users\\chandrahas.deshabati\\Downloads\\claimflow_module2_backend\\backend\\app\\uploads\\CLM-2026-0001\\a75cba26fae7454594eeaf1bfd5a2c5f.pdf",
+    "mime_type": "application/pdf",
+    "file_size": 41460,
+    "uploaded_at": "2026-09-21T09:56:22.420603+00:00"
+  },
+  {
+    "document_id": "DOC-0F5BAAC1AF4A",
+    "claim_id": "CLM-2026-0001",
+    "uploaded_by_user_id": "USR-CLAIMANT-001",
+    "document_type": "MEDICAL_REPORT",
+    "original_file_name": "SUPPLIER_PROJECT_SECURITY_POLICY_-_Cigna_Compliance_Policy_Member_Info.pdf",
+    "stored_file_name": "49c865c179324b439d933130b6409b8e.pdf",
+    "file_path": "C:\\Users\\chandrahas.deshabati\\Downloads\\claimflow_module2_backend\\backend\\app\\uploads\\CLM-2026-0001\\49c865c179324b439d933130b6409b8e.pdf",
+    "mime_type": "application/pdf",
+    "file_size": 1027385,
+    "uploaded_at": "2026-09-21T09:57:58.109704+00:00"
+  }
+]

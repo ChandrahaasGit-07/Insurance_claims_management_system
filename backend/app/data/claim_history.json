@@ -1,0 +1,11 @@
+[
+  {
+    "history_id": "HIS-FE1699E18C1A",
+    "claim_id": "CLM-2026-0001",
+    "updated_by_user_id": "USR-CLAIMANT-001",
+    "status_from": "DRAFT",
+    "status_to": "SUBMITTED",
+    "remarks": "Claim submitted.",
+    "changed_at": "2026-09-21T10:01:58.299877+00:00"
+  }
+]

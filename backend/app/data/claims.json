@@ -1,0 +1,22 @@
+[
+  {
+    "claim_id": "CLM-2026-0001",
+    "claimant_user_id": "USR-CLAIMANT-001",
+    "claim_type": "HOSPITALIZATION",
+    "reason_for_claim": "Hospital treatment and recovery",
+    "hospital_name": "ABC Hospital",
+    "hospital_address": "Chennai Main Road",
+    "pincode": "600001",
+    "treatment_date": "2026-09-10",
+    "treatment_details": "Hospitalization and follow-up treatment",
+    "claimed_amount": "55000.00",
+    "status": "SUBMITTED",
+    "assigned_officer_id": "USR-OFFICER-001",
+    "remarks": null,
+    "created_at": "2026-09-21T08:04:43.449482+00:00",
+    "submitted_at": "2026-09-21T10:01:58.266157+00:00",
+    "assigned_at": "2026-09-21T10:01:58.316916+00:00",
+    "reviewed_at": null,
+    "updated_at": "2026-09-21T10:01:58.316916+00:00"
+  }
+]

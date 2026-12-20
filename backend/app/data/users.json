@@ -1,0 +1,32 @@
+[
+  {
+    "user_id": "USR-CLAIMANT-001",
+    "full_name": "Ravi Demo",
+    "email": "ravi.user@claimflow.local",
+    "phone": "9000000001",
+    "password_hash": "MEMBER_1_WILL_REPLACE_WITH_REAL_HASH",
+    "role": "CLAIMANT",
+    "is_active": true,
+    "created_at": "2026-09-20T00:00:00+00:00"
+  },
+  {
+    "user_id": "USR-OFFICER-001",
+    "full_name": "Priya Officer",
+    "email": "priya.officer@claimflow.local",
+    "phone": "9000000002",
+    "password_hash": "MEMBER_1_WILL_REPLACE_WITH_REAL_HASH",
+    "role": "CLAIMS_OFFICER",
+    "is_active": true,
+    "created_at": "2026-09-20T00:00:00+00:00"
+  },
+  {
+    "user_id": "USR-OFFICER-002",
+    "full_name": "Arun Officer",
+    "email": "arun.officer@claimflow.local",
+    "phone": "9000000003",
+    "password_hash": "MEMBER_1_WILL_REPLACE_WITH_REAL_HASH",
+    "role": "CLAIMS_OFFICER",
+    "is_active": true,
+    "created_at": "2026-09-20T00:00:00+00:00"
+  }
+]
