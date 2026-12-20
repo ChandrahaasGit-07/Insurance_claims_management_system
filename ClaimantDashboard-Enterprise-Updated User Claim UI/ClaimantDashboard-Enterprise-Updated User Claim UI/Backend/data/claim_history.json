@@ -1,0 +1,20 @@
+[
+  {
+    "history_id": "HIS-34ABFED01780",
+    "claim_id": "CLM-2026-0001",
+    "updated_by_user_id": "USR-3BB1618D",
+    "status_from": "DRAFT",
+    "status_to": "SUBMITTED",
+    "remarks": "Claim submitted.",
+    "changed_at": "2026-09-26T08:52:12.021292+00:00"
+  },
+  {
+    "history_id": "HIS-E0AD1E9EF78F",
+    "claim_id": "CLM-2026-0003",
+    "updated_by_user_id": "USR-3BB1618D",
+    "status_from": "DRAFT",
+    "status_to": "SUBMITTED",
+    "remarks": "Claim submitted.",
+    "changed_at": "2026-09-26T09:30:26.699020+00:00"
+  }
+]
