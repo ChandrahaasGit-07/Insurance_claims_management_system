@@ -1,0 +1,74 @@
+[
+  {
+    "document_id": "DOC-FC40198186B8",
+    "claim_id": "CLM-2026-0001",
+    "uploaded_by_user_id": "USR-3BB1618D",
+    "document_type": "HOSPITAL_BILL",
+    "original_file_name": "Metro_Pass_Application..pdf",
+    "stored_file_name": "dd26389dfb48491e95db9ce020423b3a.pdf",
+    "file_path": "C:\\Users\\chandrahas.deshabati\\Downloads\\ClaimantDashboard-Enterprise-Updated User Claim UI\\Backend\\uploads\\CLM-2026-0001\\dd26389dfb48491e95db9ce020423b3a.pdf",
+    "mime_type": "application/pdf",
+    "file_size": 41460,
+    "uploaded_at": "2026-09-26T08:51:52.847569+00:00"
+  },
+  {
+    "document_id": "DOC-33C3B7FC23F9",
+    "claim_id": "CLM-2026-0001",
+    "uploaded_by_user_id": "USR-3BB1618D",
+    "document_type": "DISCHARGE_SUMMARY",
+    "original_file_name": "Metro_Pass_Application..pdf",
+    "stored_file_name": "0bf749d9e1e44e95856316b4147a55c0.pdf",
+    "file_path": "C:\\Users\\chandrahas.deshabati\\Downloads\\ClaimantDashboard-Enterprise-Updated User Claim UI\\Backend\\uploads\\CLM-2026-0001\\0bf749d9e1e44e95856316b4147a55c0.pdf",
+    "mime_type": "application/pdf",
+    "file_size": 41460,
+    "uploaded_at": "2026-09-26T08:51:59.163030+00:00"
+  },
+  {
+    "document_id": "DOC-91A161CA4D9F",
+    "claim_id": "CLM-2026-0001",
+    "uploaded_by_user_id": "USR-3BB1618D",
+    "document_type": "MEDICAL_REPORT",
+    "original_file_name": "Metro_Pass_Application..pdf",
+    "stored_file_name": "4963922c62294dd5bc555a6c11994edf.pdf",
+    "file_path": "C:\\Users\\chandrahas.deshabati\\Downloads\\ClaimantDashboard-Enterprise-Updated User Claim UI\\Backend\\uploads\\CLM-2026-0001\\4963922c62294dd5bc555a6c11994edf.pdf",
+    "mime_type": "application/pdf",
+    "file_size": 41460,
+    "uploaded_at": "2026-09-26T08:52:06.149486+00:00"
+  },
+  {
+    "document_id": "DOC-54B0F9A0B5DF",
+    "claim_id": "CLM-2026-0003",
+    "uploaded_by_user_id": "USR-3BB1618D",
+    "document_type": "HOSPITAL_BILL",
+    "original_file_name": "Metro_Pass_Application..pdf",
+    "stored_file_name": "de48a8f56c2d47ae8df105a04361b518.pdf",
+    "file_path": "C:\\Users\\chandrahas.deshabati\\Downloads\\ClaimantDashboard-Enterprise-Updated User Claim UI\\Backend\\uploads\\CLM-2026-0003\\de48a8f56c2d47ae8df105a04361b518.pdf",
+    "mime_type": "application/pdf",
+    "file_size": 41460,
+    "uploaded_at": "2026-09-26T09:29:58.567949+00:00"
+  },
+  {
+    "document_id": "DOC-A71214FD5F13",
+    "claim_id": "CLM-2026-0003",
+    "uploaded_by_user_id": "USR-3BB1618D",
+    "document_type": "DISCHARGE_SUMMARY",
+    "original_file_name": "Metro_Pass_Application..pdf",
+    "stored_file_name": "38151390b2ea493aba37292f649594d7.pdf",
+    "file_path": "C:\\Users\\chandrahas.deshabati\\Downloads\\ClaimantDashboard-Enterprise-Updated User Claim UI\\Backend\\uploads\\CLM-2026-0003\\38151390b2ea493aba37292f649594d7.pdf",
+    "mime_type": "application/pdf",
+    "file_size": 41460,
+    "uploaded_at": "2026-09-26T09:30:08.627596+00:00"
+  },
+  {
+    "document_id": "DOC-B4525E6FB1BB",
+    "claim_id": "CLM-2026-0003",
+    "uploaded_by_user_id": "USR-3BB1618D",
+    "document_type": "MEDICAL_REPORT",
+    "original_file_name": "Metro_Pass_Application..pdf",
+    "stored_file_name": "786e6bccfe40482abd408e625495f692.pdf",
+    "file_path": "C:\\Users\\chandrahas.deshabati\\Downloads\\ClaimantDashboard-Enterprise-Updated User Claim UI\\Backend\\uploads\\CLM-2026-0003\\786e6bccfe40482abd408e625495f692.pdf",
+    "mime_type": "application/pdf",
+    "file_size": 41460,
+    "uploaded_at": "2026-09-26T09:30:20.113078+00:00"
+  }
+]

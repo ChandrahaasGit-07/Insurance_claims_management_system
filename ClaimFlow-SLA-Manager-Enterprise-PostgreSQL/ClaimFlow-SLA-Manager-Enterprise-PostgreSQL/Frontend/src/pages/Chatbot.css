@@ -1,0 +1,228 @@
+.claimflow-chat-fab {
+  position: fixed;
+  right: 24px;
+  bottom: 24px;
+  z-index: 1000;
+  width: 58px;
+  height: 58px;
+  border: 0;
+  border-radius: 50%;
+  background: #087f82;
+  color: #fff;
+  display: grid;
+  place-items: center;
+  font-size: 25px;
+  line-height: 1;
+  cursor: pointer;
+  box-shadow: 0 10px 28px rgba(16, 47, 75, 0.28);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.claimflow-chat-fab:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 14px 34px rgba(16, 47, 75, 0.34);
+}
+
+.claimflow-chat-fab.open {
+  font-size: 31px;
+}
+
+.claimflow-chat-window {
+  position: fixed;
+  right: 24px;
+  bottom: 94px;
+  z-index: 999;
+  width: min(390px, calc(100vw - 32px));
+  height: min(590px, calc(100vh - 125px));
+  min-height: 430px;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  background: #fff;
+  border: 1px solid #dce4ef;
+  border-radius: 18px;
+  box-shadow: 0 20px 55px rgba(16, 47, 75, 0.24);
+}
+
+.claimflow-chat-header {
+  padding: 17px 18px;
+  background: #102f4b;
+  color: #fff;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+.claimflow-chat-brand {
+  color: #8fe1e0;
+  letter-spacing: 0.1em;
+  font-size: 10px;
+  font-weight: 800;
+}
+
+.claimflow-chat-header h2 {
+  margin: 4px 0 2px;
+  font-size: 18px;
+}
+
+.claimflow-chat-header p {
+  margin: 0;
+  color: #d5e5ef;
+  font-size: 11px;
+}
+
+.claimflow-chat-close {
+  width: 32px;
+  height: 32px;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.12);
+  color: #fff;
+  font-size: 24px;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.claimflow-chat-messages {
+  flex: 1;
+  overflow-y: auto;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 11px;
+  background: #f7f9fc;
+}
+
+.claimflow-chat-empty {
+  margin: auto;
+  max-width: 270px;
+  text-align: center;
+  color: #64748b;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.claimflow-chat-empty strong {
+  color: #102f4b;
+  font-size: 18px;
+}
+
+.claimflow-chat-empty p {
+  margin: 7px 0 0;
+}
+
+.claimflow-chat-msg {
+  max-width: 82%;
+  padding: 11px 13px;
+  border-radius: 14px;
+  white-space: pre-wrap;
+  line-height: 1.5;
+  font-size: 13px;
+}
+
+.claimflow-chat-msg.user {
+  align-self: flex-end;
+  background: #087f82;
+  color: #fff;
+  border-bottom-right-radius: 4px;
+}
+
+.claimflow-chat-msg.assistant {
+  align-self: flex-start;
+  background: #fff;
+  color: #26384c;
+  border: 1px solid #e2e8f0;
+  border-bottom-left-radius: 4px;
+}
+
+.claimflow-chat-msg small {
+  display: block;
+  margin-top: 7px;
+  color: #718197;
+  font-size: 9px;
+}
+
+.claimflow-chat-composer {
+  display: flex;
+  gap: 8px;
+  padding: 12px;
+  background: #fff;
+  border-top: 1px solid #e2e8f0;
+}
+
+.claimflow-chat-composer input {
+  flex: 1;
+  min-width: 0;
+  border: 1px solid #cbd5e1;
+  border-radius: 10px;
+  padding: 10px 11px;
+  font-size: 12px;
+  outline: none;
+}
+
+.claimflow-chat-composer input:focus {
+  border-color: #087f82;
+  box-shadow: 0 0 0 2px rgba(8, 127, 130, 0.1);
+}
+
+.claimflow-chat-composer button {
+  border: 0;
+  border-radius: 10px;
+  padding: 10px 13px;
+  background: #087f82;
+  color: #fff;
+  font-size: 11px;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.claimflow-chat-composer button:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+@media (max-width: 620px) {
+  .claimflow-chat-fab {
+    right: 16px;
+    bottom: 16px;
+  }
+
+  .claimflow-chat-window {
+    right: 16px;
+    bottom: 86px;
+    width: calc(100vw - 32px);
+    height: calc(100vh - 110px);
+  }
+}
+
+.claimflow-chat-msg .chat-message-text{line-height:1.55;}
+.claimflow-chat-msg .chat-claim-card{
+  margin-top:10px;
+  padding:10px;
+  border:1px solid #dce6ef;
+  border-radius:10px;
+  background:#f8fbfe;
+}
+.claimflow-chat-msg .chat-claim-card-title{
+  margin-bottom:3px;
+  color:#087f82;
+  font-size:9px;
+  font-weight:800;
+  letter-spacing:.08em;
+  text-transform:uppercase;
+}
+.claimflow-chat-msg .chat-claim-card > strong{display:block;color:#102f4b;margin-bottom:8px;}
+.chat-claim-grid{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:7px;
+}
+.chat-claim-grid span{
+  display:flex;
+  flex-direction:column;
+  gap:2px;
+  color:#718197;
+  font-size:9px;
+}
+.chat-claim-grid b{color:#26384c;font-size:10px;font-weight:700;}
