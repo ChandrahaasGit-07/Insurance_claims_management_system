@@ -1,4 +1,0 @@
-[
-  {"claim_id":"CLM-1001","owner":"demo.user","policy_number":"POL-5001","type":"Health","status":"Under Review","submitted_date":"2026-09-15","payment_status":"Not yet approved"},
-  {"claim_id":"CLM-1002","owner":"demo.user","policy_number":"POL-5001","type":"Health","status":"Approved","submitted_date":"2026-08-28","payment_status":"Processing"}
-]

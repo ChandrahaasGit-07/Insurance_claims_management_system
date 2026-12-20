@@ -1,5 +1,0 @@
-{
-  "documents":["Completed claim form","Policy number","Government-issued identity proof","Relevant medical bills or supporting invoices","Medical reports where applicable"],
-  "status_messages":{"Submitted":"Your claim has been received and is waiting for review.","Under Review":"Your claim is currently being reviewed by the claims team.","Approved":"Your claim has been approved and payment processing can proceed.","Rejected":"Your claim was not approved. Please contact the claims team for the applicable reason."},
-  "next_steps":"The claims team reviews coverage and supporting information. If more information is required, the claim may be placed on hold until the requested documents are received."
-}
